@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         X Interaction Toolkit
 // @namespace    https://github.com/b8l8u8e8/x-interaction-toolkit
-// @version      0.3.7
+// @version      0.3.8
 // @description  Input an X username and rank accounts that interact with it using your logged-in web session.
 // @author       b8l8u8e8
 // @homepageURL  https://github.com/b8l8u8e8/x-interaction-toolkit
